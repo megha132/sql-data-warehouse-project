@@ -20,6 +20,8 @@ The project focuses on the following key activities:
 - **Data Quality:** Implement validation checks to ensure data accuracy, consistency, and reliability.
 
 ## 🏗️ Data Architecture
+<img width="821" height="755" alt="image" src="https://github.com/user-attachments/assets/e10c438b-9373-43d3-91ec-37ba5c1cc671" />
+
 
 The project follows the **Medallion Architecture**, which organizes data into three layers: Bronze, Silver, and Gold.
 
